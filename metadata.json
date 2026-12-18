@@ -1,0 +1,5 @@
+{
+  "name": "Duster Dash",
+  "description": "Duster 1.6 16V live OBD-II telemetry dashboard and diagnostic fault code scanner.",
+  "requestFramePermissions": []
+}
